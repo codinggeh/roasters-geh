@@ -1,0 +1,10 @@
+export { default as CustomCursor } from './CustomCursor.svelte';
+export { default as LanguageToggle } from './LanguageToggle.svelte';
+export { default as Preloader } from './Preloader.svelte';
+export { default as Navbar } from './Navbar.svelte';
+export { default as Hero } from './Hero.svelte';
+export { default as About } from './About.svelte';
+export { default as Menu } from './Menu.svelte';
+export { default as Gallery } from './Gallery.svelte';
+export { default as Contact } from './Contact.svelte';
+export { default as Footer } from './Footer.svelte';

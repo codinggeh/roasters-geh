@@ -1,0 +1,5 @@
+# Allow all crawlers (indexing enabled)
+User-agent: *
+Allow: /
+
+Sitemap: https://roasters-geh.netlify.app/sitemap.xml

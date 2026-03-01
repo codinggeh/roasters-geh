@@ -1,0 +1,17 @@
+{
+  "name": "RoastersGeh",
+  "short_name": "RoastersGeh",
+  "description": "RoastersGeh - Premium Artisanal Coffee Shop",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1A1A1B",
+  "theme_color": "#D4A853",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

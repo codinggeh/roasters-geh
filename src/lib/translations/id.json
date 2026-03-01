@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "menu": "Menu",
+    "contact": "Kontak",
+    "disclaimer": "Disclaimer",
+    "toggle": "Buka atau tutup menu navigasi"
+  },
+  "hero": {
+    "title": "ROASTERS GEH",
+    "subtitle": "Di mana kegelapan bertemu dengan sangrai sempurna.",
+    "cta": "Jelajahi Biji Kami",
+    "scrollLabel": "Gulir"
+  },
+  "developer": {
+    "credit": "Dibuat dengan penuh dedikasi oleh",
+    "name": "codinggeh.com",
+    "seoKeywords": "Pengembang SvelteKit, Frontend Engineer Kreatif, Desain Web Premium, codinggeh.com",
+    "socials": {
+      "instagram": "https://instagram.com/codinggeh",
+      "twitter": "https://twitter.com/codinggeh",
+      "github": "https://github.com/codinggeh/roasters-geh"
+    }
+  },
+  "about": {
+    "title": "Cerita Kami",
+    "description": "Lahir dari inspirasi tengah malam dan hasrat akan kopi luar biasa, RoastersGeh menghadirkan biji yang disangrai sempurna.",
+    "story": "Setiap cangkir menceritakan dedikasi, dari dataran tinggi Indonesia hingga ritual pagi Anda."
+  },
+  "menu": {
+    "title": "Menu",
+    "subtitle": "Dibuat dengan presisi, disajikan dengan passion",
+    "addToOrderLabel": "Tambah ke pesanan",
+    "items": {
+      "espresso": {
+        "name": "Espresso Tengah Malam",
+        "description": "Tegas, intens, dan tanpa kompromi gelap"
+      },
+      "cappuccino": {
+        "name": "Cappuccino Beludru",
+        "description": "Busa halus bertemu espresso kaya"
+      },
+      "pourOver": {
+        "name": "Pour Over Cahaya Bulan",
+        "description": "Single origin, diteteskan perlahan hingga sempurna"
+      },
+      "coldBrew": {
+        "name": "Cold Brew Gerhana",
+        "description": "Direndam 24 jam, halus seperti malam"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Meracik mimpi dalam kegelapan",
+    "rights": "Hak cipta dilindungi"
+  },
+  "gallery": {
+    "eyebrow": "Kunjungi Kami",
+    "titleLine1": "Rasakan",
+    "titleHighlight": "Suasananya",
+    "hoursLabel": "Jam Operasional",
+    "hoursValue": "07.00 - 22.00",
+    "locationLabel": "Lokasi",
+    "locationValue": "Jakarta, Indonesia"
+  },
+  "contact": {
+    "title": "Hubungi Kami",
+    "description": "Punya pertanyaan atau ingin memesan sesi cupping privat? Hubungi kami.",
+    "form": {
+      "nameLabel": "Nama",
+      "emailLabel": "Email",
+      "messageLabel": "Pesan",
+      "namePlaceholder": "Nama Anda",
+      "emailPlaceholder": "email@anda.com",
+      "messagePlaceholder": "Ceritakan apa yang Anda cari...",
+      "submit": "Kirim Pesan"
+    }
+  },
+  "meta": {
+    "title": "RoastersGeh | Dikembangkan oleh codinggeh.com",
+    "description": "Mahakarya portofolio SvelteKit berkinerja tinggi yang dikembangkan oleh codinggeh.com."
+  },
+  "disclaimer": {
+    "backLabel": "← Kembali ke Beranda",
+    "heading": "Disclaimer & Pengakuan",
+    "intro": "Platform ini adalah portofolio non-komersial yang dibangun semata-mata untuk tujuan edukasi dan demonstrasi. Semua aset, gambar, dan konten yang ditampilkan di sini adalah materi dummy/placeholder yang digunakan hanya untuk mengilustrasikan kemampuan desain dan rekayasa.",
+    "introNote": "Kami tidak meng-host, mendistribusikan, menyiarkan, atau memonetisasi media yang dilindungi hak cipta. Semua aset visual bersifat royalty-free, diproduksi sendiri, atau bersumber dari perpustakaan berlisensi terbuka. Jika Anda yakin konten tertentu perlu dihapus, silakan hubungi kami melalui saluran pengembang di bawah.",
+    "contentTitle": "Aset & Konten",
+    "contentBody": "Semua gambar, ilustrasi, dan media yang digunakan di seluruh situs ini adalah aset placeholder atau tiruan yang dimaksudkan untuk mensimulasikan pengalaman kedai kopi nyata demi keperluan demonstrasi portofolio. Tidak ada produk, menu, atau layanan nyata yang ditawarkan.",
+    "purposeTitle": "Tujuan Proyek",
+    "purposeBody": "RoastersGeh adalah proyek portofolio rekayasa front-end yang mendemonstrasikan teknologi web modern termasuk SvelteKit, desain responsif Tailwind CSS, animasi GSAP, dan internasionalisasi (i18n). Ini bukan produk komersial dan tidak menghasilkan pendapatan.",
+    "developerLabel": "Pengembang",
+    "developerBuiltBy": "Dibangun oleh codinggeh.com",
+    "developerSubtitle": "Demonstrasi rekayasa web & pengembangan kreatif.",
+    "websiteLabel": "Website"
+  },
+  "aria": {
+    "languageSwitchToId": "Ganti ke Bahasa Indonesia",
+    "languageSwitchToEn": "Switch to English",
+    "instagram": "Instagram",
+    "twitter": "Twitter",
+    "github": "GitHub"
+  },
+  "alt": {
+    "heroImage": "Ekstraksi kopi gelap dan moody",
+    "aboutImage": "Seni latte yang dituang",
+    "galleryImage": "Interior kedai kopi estetis"
+  }
+}

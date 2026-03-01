@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "menu": "Menu",
+    "contact": "Contact",
+    "disclaimer": "Disclaimer",
+    "toggle": "Toggle navigation menu"
+  },
+  "hero": {
+    "title": "ROASTERS GEH",
+    "subtitle": "Where darkness meets the perfect roast.",
+    "cta": "Explore Our Beans",
+    "scrollLabel": "Scroll"
+  },
+  "developer": {
+    "credit": "Crafted with passion by",
+    "name": "codinggeh.com",
+    "seoKeywords": "SvelteKit Developer, Creative Frontend Engineer, Award Winning Web Design, codinggeh.com",
+    "socials": {
+      "instagram": "https://instagram.com/codinggeh",
+      "twitter": "https://twitter.com/codinggeh",
+      "github": "https://github.com/codinggeh/roasters-geh"
+    }
+  },
+  "about": {
+    "title": "Our Story",
+    "description": "Born from midnight inspirations and a passion for exceptional coffee, RoastersGeh brings you beans roasted to perfection.",
+    "story": "Every cup tells a story of dedication, from the highlands of Indonesia to your morning ritual."
+  },
+  "menu": {
+    "title": "The Menu",
+    "subtitle": "Crafted with precision, served with passion",
+    "addToOrderLabel": "Add to order",
+    "items": {
+      "espresso": {
+        "name": "Midnight Espresso",
+        "description": "Bold, intense, and unapologetically dark"
+      },
+      "cappuccino": {
+        "name": "Velvet Cappuccino",
+        "description": "Silky foam meets rich espresso"
+      },
+      "pourOver": {
+        "name": "Moonlit Pour Over",
+        "description": "Single origin, slow-dripped to perfection"
+      },
+      "coldBrew": {
+        "name": "Eclipse Cold Brew",
+        "description": "24-hour steeped, smooth as night"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Brewing dreams in the dark",
+    "rights": "All rights reserved"
+  },
+  "gallery": {
+    "eyebrow": "Visit Us",
+    "titleLine1": "Experience the",
+    "titleHighlight": "Atmosphere",
+    "hoursLabel": "Hours",
+    "hoursValue": "7AM - 10PM",
+    "locationLabel": "Location",
+    "locationValue": "Jakarta, ID"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "description": "Have a question or want to book a private tasting? Reach out to us.",
+    "form": {
+      "nameLabel": "Name",
+      "emailLabel": "Email",
+      "messageLabel": "Message",
+      "namePlaceholder": "Your name",
+      "emailPlaceholder": "your@email.com",
+      "messagePlaceholder": "Tell us what you're looking for...",
+      "submit": "Send Message"
+    }
+  },
+  "meta": {
+    "title": "RoastersGeh | Engineered by codinggeh.com",
+    "description": "A high-performance SvelteKit portfolio showcase engineered by codinggeh.com."
+  },
+  "disclaimer": {
+    "backLabel": "← Back to Home",
+    "heading": "Disclaimer & Acknowledgements",
+    "intro": "This platform is a non-commercial portfolio showcase built strictly for educational and demonstration purposes. All assets, images, and content displayed here are dummy/placeholder materials used solely to illustrate design and engineering capabilities.",
+    "introNote": "We do not host, distribute, stream, or monetize any copyrighted media. All visual assets are either royalty-free, self-produced, or sourced from open-licensed libraries. If you believe any content requires removal, please reach out via the developer channels below.",
+    "contentTitle": "Assets & Content",
+    "contentBody": "All images, illustrations, and media used throughout this site are placeholder or mock assets intended to simulate a real coffee shop experience for portfolio demonstration. No real products, menus, or services are offered.",
+    "purposeTitle": "Project Purpose",
+    "purposeBody": "RoastersGeh is a front-end engineering portfolio project demonstrating modern web technologies including SvelteKit, Tailwind CSS responsive design, GSAP animations, and internationalization (i18n). It is not a commercial product and does not generate revenue.",
+    "developerLabel": "Developer",
+    "developerBuiltBy": "Built by codinggeh.com",
+    "developerSubtitle": "A showcase of web engineering & creative development.",
+    "websiteLabel": "Website"
+  },
+  "aria": {
+    "languageSwitchToId": "Switch to Indonesian",
+    "languageSwitchToEn": "Switch to English",
+    "instagram": "Instagram",
+    "twitter": "Twitter",
+    "github": "GitHub"
+  },
+  "alt": {
+    "heroImage": "Dark, moody coffee extraction",
+    "aboutImage": "Latte art pouring",
+    "galleryImage": "Aesthetic coffee shop interior"
+  }
+}
